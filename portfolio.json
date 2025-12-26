@@ -1,0 +1,64 @@
+{
+    "holdings": [
+        {
+            "symbol": "MSFT",
+            "shares": 100,
+            "avg_cost": 20.0
+        },
+        {
+            "symbol": "GOOGL",
+            "shares": 40,
+            "avg_cost": 55.8
+        },
+        {
+            "symbol": "AMZN",
+            "shares": 30,
+            "avg_cost": 68.2
+        },
+        {
+            "symbol": "NVDA",
+            "shares": 25,
+            "avg_cost": 47.0
+        },
+        {
+            "symbol": "TSLA",
+            "shares": 20,
+            "avg_cost": 110.0
+        },
+        {
+            "symbol": "JPM",
+            "shares": 60,
+            "avg_cost": 95.4
+        },
+        {
+            "symbol": "V",
+            "shares": 35,
+            "avg_cost": 135.0
+        },
+        {
+            "symbol": "JNJ",
+            "shares": 50,
+            "avg_cost": 125.8
+        },
+        {
+            "symbol": "XOM",
+            "shares": 80,
+            "avg_cost": 62.3
+        },
+        {
+            "symbol": "VOO",
+            "shares": 45,
+            "avg_cost": 280.5
+        },
+        {
+            "symbol": "QQQ",
+            "shares": 30,
+            "avg_cost": 310.2
+        },
+        {
+            "symbol": "AAPL",
+            "shares": 10,
+            "avg_cost": 150.0
+        }
+    ]
+}
